@@ -2,7 +2,7 @@
 ```
 git clone https://github.com/SausageTeam/sausagefire-backend.git
 ```
-2. I will create a new release_DATE branch every day. Follow those steps: 
+2. Daily work should follow those steps: 
 ```bash
 git checkout develop
 
