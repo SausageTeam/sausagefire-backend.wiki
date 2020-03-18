@@ -1,1 +1,1 @@
-- [Git usage](https://github.com/SausageTeam/sausagefire-frontend/wiki/Git)
+- [Git usage](https://github.com/SausageTeam/sausagefire-backend/wiki/Git)
