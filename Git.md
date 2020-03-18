@@ -2,7 +2,7 @@
 ```
 git clone https://github.com/SausageTeam/sausagefire-backend.git
 ```
-2. Daily work should follow those steps: 
+2. Daily work should start with the following steps:  
 ```bash
 git checkout develop
 
